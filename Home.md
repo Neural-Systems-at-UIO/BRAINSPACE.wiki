@@ -6,6 +6,13 @@ All the scripts used to organize and analyze data for data visualizations presen
 
 All scripts were created and run using RStudio version 4.0.0 (2020-04-24) -- "Arbor Day".
 
+# Folders
+
+1. [Figure3_QCAlign_Compile&Analyze](https://github.com/Neural-Systems-at-UIO/BRAINSPACE/wiki/Figure3_QCAlign_Compile&Analyze)
+2. [Figure3&4_NutilResults_Compile&Analyze](https://github.com/Neural-Systems-at-UIO/BRAINSPACE/wiki/Figure3&4_NutilResults_Compile&Analyze)
+3. [Figure5_MultilevelCorrelation](https://github.com/Neural-Systems-at-UIO/BRAINSPACE/wiki/Figure5_MultilevelCorrelation)
+4. [Figure6_WebGestaltOutput_SampleMatch](https://github.com/Neural-Systems-at-UIO/BRAINSPACE/wiki/Figure6_WebGestaltOutput_SampleMatch)
+
 
 
 
