@@ -3,15 +3,16 @@
 ### Purpose: 
 
 The script contains the code to run a multi-level partial correlation to investigate the effect of age and stain load on gene expression. Only 5XFAD samples with paired IHC and RNAseq data were selected (n=34); therefore, all animals in this analysis had one hemisphere fixed for IHC and the contralateral hippocampus dissected for bulk RNAseq.
-Input files: This script reads in the output of the default R/DESeq2 pipeline ‘DESeq_ModelOutput_Interaction_BySample.rds’. This file contains the normalized gene expression count data, the variance stabilizing transformed count data, and the sample metadata.
-Output files: 
 
-* Multi-level correlation output per stain is saved. These R objects have the correlation data formatted in two different formats (long and wide format)
-o	'Hippo_AB1.42 _correlations_summary_results_SampleMatch.rds', ‘Hippo_NeuN_correlations_summary_results_SampleMatch.rds',  ‘Hippo_GFAP_correlations_summary_results_SampleMatch.rds', ‘Hippo_Iba1_correlations_summary_results_SampleMatch.rds'
-* FDR-corrected p-values per multi-level correlation per stain:
-o	"MultilevelCorrOutput_Iba1.csv", “MultilevelCorrOutput_NeuN.csv”, “MultilevelCorrOutput_GFAP.csv”, “MultilevelCorrOutput_AB1.42.csv”
-•	Multi-level correlation output per stain with FDR-corrected p-values for all stains: 
-"MultilevelCorrOutput_FDRAdjusted_AllStains.csv"
+### Input files: 
+
+This script reads in the output of the default R/DESeq2 pipeline ‘DESeq_ModelOutput_Interaction_BySample.rds’. This file contains the normalized gene expression count data, the variance stabilizing transformed count data, and the sample metadata.
+
+### Output files: 
+
+* Multi-level correlation output per stain is saved. These R objects have the correlation data formatted in two different formats (long and wide format). 'Hippo_AB1.42 _correlations_summary_results_SampleMatch.rds', ‘Hippo_NeuN_correlations_summary_results_SampleMatch.rds',  ‘Hippo_GFAP_correlations_summary_results_SampleMatch.rds', ‘Hippo_Iba1_correlations_summary_results_SampleMatch.rds'
+* FDR-corrected p-values per multi-level correlation per stain: "MultilevelCorrOutput_Iba1.csv", “MultilevelCorrOutput_NeuN.csv”, “MultilevelCorrOutput_GFAP.csv”, “MultilevelCorrOutput_AB1.42.csv”
+* Multi-level correlation output per stain with FDR-corrected p-values for all stains: "MultilevelCorrOutput_FDRAdjusted_AllStains.csv"
 
 ### Application in Manuscript: Multi-level correlation results produced from this script are represented in Figure 5a-c.
 
