@@ -36,4 +36,26 @@ After line 141 the following files are created:
 
 These output files are used to plot the data shown in Figures 3b, 4a-b, and subset to run the correlations in Figure 5.
 
+`ANOVA_Wilcoxon_Statistics.R`
+
+**Purpose:**
+
+This script contains code to run the statistical analyses included in the manuscript. The first part of the script runs a type 2 Anova to detect age and strain-related differences in stain load output from QuickNII and VisuAlign registration among 5XFAD animals. The second part of the script runs a Wilcoxon test to detect significant differences in stain load between the output from QuickNII-only registration versus QuickNII and VisuAlign registration. 
+
+**Input files:**
+
+Datasets output from the `CompileNutilOutput_IntermediateRegions.R` script are read into this script to perform statistical analyses. The input files contain regional stain load. The input files are: ‘IntermediateCustomRegions_Load_byRegistrationType.csv ‘and ‘NLvsRG_IntermediateCustomRegions_Load.csv’.
+
+**Output files:**
+
+* "LoadxAgexStrain_AnovaResults_AllRegions.csv": a .csv file with raw output from the ANOVA test
+* "AllStain_NL_LoadxAgexStrain_AnovaResults_FDRCorrected.csv": ": a .csv file with output from the ANOVA test after false discovery rate (FDR)-corrected p-value adjustment
+* 'RegionalRegistrationTypeComparison_Wilcoxon_AllSex_’age’.csv': a .csv file with raw output from the Wilcoxon test comparing regional registration output by ‘age’. Two files should be created, one from subsetting the 6m data and running the code, and another after subsetting and running the code with the 14m data.
+* 'RegionalRegistrationTypeComparison_Wilcoxon_AllSex_’age’_FDRCorrected.csv':  a .csv file with FDR-corrected p-values output from the Wilcoxon test comparing regional registration output by ‘age’. Two files should be created, one from subsetting the 6m data and running the code, and another after subsetting and running the code with the 14m data.
+
+**Application in Manuscript:** 
+
+ANOVA results are integrated to add the appropriate significance asterisk in Figure 4a. Wilcoxon results are included in the supplementary table 6 as a reference to indicate which regions are significantly impacted by the additional nonlinear warping performed in VisuAlign. 
+
+
  
