@@ -2,7 +2,7 @@ Welcome to the BRAINSPACE wiki.
 
 # Overview of scripts 
 
-All scripts used to organize and analyze data for data visualizations presented in the [BRAINSPACE article](https://www.biorxiv.org/content/10.1101/2023.02.27.530226v1) are included here. All data input into these scripts is located in the BRAINSPACE project hosted by [EBRAINS](https://doi.org/10.25493/SZ0M-EE6) (images and Nutil output) and in the IHC&RNAseqIntegration folder in this Github repository. 
+All the scripts used to organize and analyze data for data visualizations presented in the [BRAINSPACE article](https://www.biorxiv.org/content/10.1101/2023.02.27.530226v1) are described here. All data input into these scripts is located in the BRAINSPACE project hosted by [EBRAINS](https://doi.org/10.25493/SZ0M-EE6) (images and Nutil output) and in the IHC&RNAseqIntegration folder in the BRAINSPACE Github repository. 
 
 All scripts were created and run using RStudio version 4.0.0 (2020-04-24) -- "Arbor Day".
 
