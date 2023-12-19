@@ -1,0 +1,16 @@
+## ‘Compile_WebGestaltResults_SampleMatch.R’
+
+## Purpose: 
+
+This script contains the code to compile the output results from the GSEA run on the web version of WebGestalt. The results output from WebGestalt are organized according to stain and non-age-adjusted or age-adjusted correlation output. 
+Input files: WebGestalt results per stain and age-adjusted or age-adjusted correlation output are located in the ‘FDR0.05’ folder that can be downloaded from GitHub. The parameters input into WebGestalt to receive this output are also included in a screenshot (WebGestalt_InputParameters.png). 
+
+## Output files: 
+
+"WebGestaltOutput_SampleMatch_FDR005.csv": a .csv file with the normalized Enrichment Score output from the GSEA from in WebGestalt per stain and correlation adjustment (age-adjusted or non-age-adjusted). Individual Reactome pathways associated with each stain and correlation adjustment method are grouped according to the parent terms.
+
+## Application in Manuscript: 
+
+The file output from this script was used to generate the heatmap shown in Figure 6. 
+
+
