@@ -7,7 +7,7 @@ Input files: WebGestalt results per stain and age-adjusted or age-adjusted corre
 
 ## Output files: 
 
-'WebGestaltOutput_SampleMatch_FDR005.csv'
+WebGestaltOutput_SampleMatch_FDR005.csv
 
 A .csv file with the normalized Enrichment Score output from the GSEA from in WebGestalt per stain and correlation adjustment (age-adjusted or non-age-adjusted). Individual Reactome pathways associated with each stain and correlation adjustment method are grouped according to the parent terms.
 
