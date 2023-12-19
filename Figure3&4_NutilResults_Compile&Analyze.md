@@ -1,4 +1,6 @@
-**Script 1:** `CompileNutilOutput_IntermediateRegions.R`
+# Script 1:
+
+`CompileNutilOutput_IntermediateRegions.R`
 
 **Purpose:**
 
@@ -36,7 +38,9 @@ After line 141 the following files are created:
 
 These output files are used to plot the data shown in Figures 3b, 4a-b, and subset to run the correlations in Figure 5.
 
-**Script 2:** `ANOVA_Wilcoxon_Statistics.R`
+#Script 2:
+
+`ANOVA_Wilcoxon_Statistics.R`
 
 **Purpose:**
 
