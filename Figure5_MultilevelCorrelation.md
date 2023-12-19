@@ -1,4 +1,4 @@
-## `MultilevelCorrelations_SampleMatch.R` script:
+## `MultilevelCorrelations_SampleMatch.R`
 
 ### Purpose: 
 
