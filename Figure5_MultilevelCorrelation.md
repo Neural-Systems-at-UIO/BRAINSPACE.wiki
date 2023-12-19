@@ -11,10 +11,14 @@ This script reads in the output of the default R/DESeq2 pipeline ‘DESeq_ModelO
 ### Output files: 
 
 * Multi-level correlation output per stain is saved. These R objects have the correlation data formatted in two different formats (long and wide format). 'Hippo_AB1.42 _correlations_summary_results_SampleMatch.rds', ‘Hippo_NeuN_correlations_summary_results_SampleMatch.rds',  ‘Hippo_GFAP_correlations_summary_results_SampleMatch.rds', ‘Hippo_Iba1_correlations_summary_results_SampleMatch.rds'
-* FDR-corrected p-values per multi-level correlation per stain: "MultilevelCorrOutput_Iba1.csv", “MultilevelCorrOutput_NeuN.csv”, “MultilevelCorrOutput_GFAP.csv”, “MultilevelCorrOutput_AB1.42.csv”
+
+* FDR-corrected p-values per multi-level correlation per stain: "MultilevelCorrOutput_Iba1.csv", “MultilevelCorrOutput_NeuN.csv”, “MultilevelCorrOutput_GFAP.csv”, “MultilevelCorrOutput_AB1.42.csv”.
+
 * Multi-level correlation output per stain with FDR-corrected p-values for all stains: "MultilevelCorrOutput_FDRAdjusted_AllStains.csv"
 
-### Application in Manuscript: Multi-level correlation results produced from this script are represented in Figure 5a-c.
+### Application in Manuscript: 
+
+Multi-level correlation results produced from this script are represented in Figure 5a-c.
 
 ## `StainLoad_GeneExpression_ScatterPlots`
 
