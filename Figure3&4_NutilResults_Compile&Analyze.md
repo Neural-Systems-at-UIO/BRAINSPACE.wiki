@@ -4,9 +4,8 @@
 
 This script contains the necessary code to compile the individual Nutil files output per stain, brain, registration type, and regional report (custom regions). The naming conventions of folders used in this script match the BRAINSPACE EBRAINS directory structure. Set the working directory to the location where all the BRAINSPACE EBRAIN data was downloaded (parent folder containing the CKT-1_stain subfolders, underlined in red in the attached screenshot). Compiled stain load data is then organized into wide and long formats and differentiated by registration type (RG: QuickNII only registration or NL: QuickNII and VisuAlign registration).
 
-[[https://github.com/Neural-Systems-at-UIO/BRAINSPACE/tree/main/Images/FileStructure.png]
+[[https://github.com/Neural-Systems-at-UIO/BRAINSPACE/tree/main/Images/FileStructure.png|alt=FilStructure]]
 
-![Image](https://github.com/Neural-Systems-at-UIO/BRAINSPACE/tree/main/Images/FileStructure.png)
 
 ### Input files:
 
