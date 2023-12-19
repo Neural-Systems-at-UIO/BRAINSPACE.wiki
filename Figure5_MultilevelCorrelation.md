@@ -29,7 +29,7 @@ Multi-level correlation output per stain with FDR-corrected p-values for all sta
 
 Multi-level correlation results produced from this script are represented in Figure 5a-c.
 
-## `StainLoad_GeneExpression_ScatterPlots`
+## `StainLoad_GeneExpression_ScatterPlots.R`
 
 ### Purpose: 
 
