@@ -1,4 +1,4 @@
-## `Compile_WebGestaltResults_SampleMatch.R?`
+## `Compile_WebGestaltResults_SampleMatch.R`
 
 ## Purpose: 
 
