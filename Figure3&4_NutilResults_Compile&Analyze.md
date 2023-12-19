@@ -6,6 +6,8 @@ This script contains the necessary code to compile the individual Nutil files ou
 
 [[https://github.com/Neural-Systems-at-UIO/BRAINSPACE/tree/main/Images/FileStructure.png]
 
+![File structure](https://github.com/Neural-Systems-at-UIO/BRAINSPACE/tree/main/Images/FileStructure.png)
+
 ### Input files:
 
 The input files for this script can vary according to which data the user is interested in. The user can compile:
