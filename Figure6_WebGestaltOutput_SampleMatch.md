@@ -8,6 +8,8 @@ This script contains the code to compile the output results from the GSEA run on
 
 WebGestalt results per stain and age-adjusted or age-adjusted correlation output are located in the ‘FDR0.05’ folder that can be downloaded from GitHub. The parameters input into WebGestalt to receive this output are also included in a screenshot (WebGestalt_InputParameters.png). 
 
+[[https://github.com/Neural-Systems-at-UIO/BRAINSPACE/blob/main/Images/WebGestalt_InputParameters.png|alt=WebGestalt]]
+
 ## Output files: 
 
 WebGestaltOutput_SampleMatch_FDR005.csv
