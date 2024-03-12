@@ -10,6 +10,8 @@ WebGestalt results per stain and age-adjusted or age-adjusted correlation output
 
 [[https://github.com/Neural-Systems-at-UIO/BRAINSPACE/blob/main/Images/WebGestalt_InputParameters.png|alt=WebGestalt]]
 
+WebGestalt was run according to these parameters for each stain and correlation method (age-adjusted and not age-adjusted). The file ReactomePA_PatenChildTable_v3.csv is also read into this script and is used to categorize the GSEA results according to parent Reactome pathways.
+
 ## Output files: 
 
 WebGestaltOutput_SampleMatch_FDR005.csv
