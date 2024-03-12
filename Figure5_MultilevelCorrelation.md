@@ -43,4 +43,6 @@ This script reads in the R object output of a DESeq model of the intercept (desi
 
 Boxplots and scatterplots integrating hippocampal stain load and gene expression data are output according to the stain and gene of interest selected. 
 
-### Application in Manuscript: This transformed data and plotting functions used in this script are represented in Figure 5d.
+### Application in Manuscript: 
+
+This transformed data and plotting functions used in this script are represented in Figure 5d.
