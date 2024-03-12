@@ -29,6 +29,7 @@ Files output per stain:
 * 'CustomRegistration_', stain, '_Wide.csv': a .csv file that has all Brain.IDs as the column names and the intermediate hierarchy custom regions as the row names. Listed Brain.IDs have a suffix of either RG or NL depending on whether the cells below are the stain load quantified QuickNII alone or QuickNII and VisuAlign registration.
 * 'CustomRegistration_', stain, '_RM', '.csv': a .csv file that has all intermediate hierarchy custom regions as the row names and the Brain.IDs as the column names. Listed regions have a suffix of either RG or NL depending on whether the cells below are the stain load quantified QuickNII alone or QuickNII and VisuAlign registration.
 * 'CustomRegistration_', stain, '_Long_RM.csv': a .csv file that has all intermediate hierarchy custom regions as the column names and the Brain.IDs as the row names. Listed Brain.IDs have a suffix of either RG or NL depending on whether the cells below are the stain load quantified QuickNII alone or QuickNII and VisuAlign registration.
+
 After line 141 the following files are created:
 * NL_IntermediateCustomRegions_Load_Slice_RM.csv: a .csv file that subsets only the load values quantified via QuickNII and VisuAlign registration for all stains combined. This file as all intermediate hierarchy custom regions as the row names and the Brain.IDs as the column names. Intermediate hierarchy custom regions per stain are listed with the stain name listed as a suffix after the region name. Strain, Age.Harvested, Sex, and 5XFAD genotype metadata are appended to the regional stain load data.
 * 'NLvsRG_IntermediateCustomRegions_Load.csv': a .csv file that lists all regional load values in the long format with Brain.IDs are the row headers and columns indicating the metadata, region, stain, registration type (RG or NL), and load percentage per registration type.
@@ -37,7 +38,7 @@ After line 141 the following files are created:
 
 ### Application in Manuscript: 
 
-These output files are used to plot the data shown in Figures 3b, 4a-b, and subset to run the correlations in Figure 5.
+These output files are used to plot the data shown in Figures 3b, 4a-b, and subset to run the correlations in Figure 5d, and in Supplemental Figure 3. This script generates the following files that are subsequently used as input source files in ANOVA_Wilcoxon_Statistics.R to perform the statistics analyses represented in Figure 4a: CustomRegistration_AB1-42_RM.csv, CustomRegistration_AB1-42_RM.csv, CustomRegistration_GFAP_RM.csv, CustomRegistration_Iba1_RM.csv, CustomRegistration_NeuN_RM.csv, CustomRegistration_Thionine_RM.csv, and IntermediateCustomRegions_Load_byRegistrationType.csv files. The output of the 'ANOVA_Wilcoxon_Statistics.R' script was also published as Supplemental Data 3 (comparison between load values generated using QuickNII alone vs using QuickNII and VisuAlign) and Supplemental Data 4 (comparison between load values from 6m animals vs 14m animals).
 
 ## `ANOVA_Wilcoxon_Statistics.R`
 
