@@ -6,7 +6,7 @@ This script contains the necessary code to compile the QCAlign output used in th
 
 ### Input files
 
-This script reads in all individual QCAlign output stat.txt files that were exported by all raters who participated in the inter-user reliability test described in the manuscript. A total of 36 files are compiled using this code.
+This script reads in all individual QCAlign output stat.txt files that were exported by all raters who participated in the inter-user reliability test described in the manuscript. A total of 36 files are compiled using this code. The raw QCAlign output data is located on the [EBRAINS portal](https://doi.org/10.25493/SZ0M-EE6).
 
 ### Output files: 
 
@@ -16,4 +16,4 @@ This script reads in all individual QCAlign output stat.txt files that were expo
 
 ### Application in Manuscript:
 
-The QCAlign output was summarized by brain region and represented in Figure 3a and Supplemental Figure 2.
+The QCAlign output was summarized by brain region and represented in Figure 3a and Supplemental Figure 2a-c.
