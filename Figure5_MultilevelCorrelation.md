@@ -37,9 +37,10 @@ This script contains the code to normalize and transform gene expression count d
 
 ### Input files: 
 
-This script reads in the R object output of a DESeq model of the intercept (design = ~1): "DESeq_ModelOutput_Intercept_BySample.rds". This object includes gene expression count data of the 34 samples included in this analysis. A file that includes the metadata and hippocampal formation stain load of the 34 samples included in this analysis is also read into this script.
+This script reads in the R object output of a DESeq model of the intercept (design = ~1): "DESeq_ModelOutput_Intercept_BySample.rds". This object includes gene expression count data of the 34 samples included in this analysis. The file SampleMatch_GroupKey.csv is also read into this script and includes the metadata and the hippocampal formation stain load of the 34 samples included in this analysis.
 
 ### Output files: 
 
 Boxplots and scatterplots integrating hippocampal stain load and gene expression data are output according to the stain and gene of interest selected. 
-Application in Manuscript: This transformed data and plotting functions used in this script are represented in Figure 5d.
+
+### Application in Manuscript: This transformed data and plotting functions used in this script are represented in Figure 5d.
