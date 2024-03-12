@@ -38,7 +38,9 @@ After line 141 the following files are created:
 
 ### Application in Manuscript: 
 
-These output files are used to plot the data shown in Figures 3b, 4a-b, and subset to run the correlations in Figure 5d, and in Supplemental Figure 3. This script generates the following files that are subsequently used as input source files in `ANOVA_Wilcoxon_Statistics.R` to perform the statistics analyses represented in Figure 4a: CustomRegistration_AB1-42_RM.csv, CustomRegistration_AB1-42_RM.csv, CustomRegistration_GFAP_RM.csv, CustomRegistration_Iba1_RM.csv, CustomRegistration_NeuN_RM.csv, CustomRegistration_Thionine_RM.csv, and IntermediateCustomRegions_Load_byRegistrationType.csv files. The output of the `ANOVA_Wilcoxon_Statistics.R` script was also published as Supplemental Data 3 (comparison between load values generated using QuickNII alone vs using QuickNII and VisuAlign) and Supplemental Data 4 (comparison between load values from 6m animals vs 14m animals).
+These output files are used to plot the data shown in Figures 3b, 4a-b, and subset to run the correlations in Figure 5d, and in Supplemental Figure 3. This script generates the following files that are subsequently used as input source files in `ANOVA_Wilcoxon_Statistics.R` to perform the statistics analyses represented in Figure 4a: CustomRegistration_AB1-42_RM.csv, CustomRegistration_AB1-42_RM.csv, CustomRegistration_GFAP_RM.csv, CustomRegistration_Iba1_RM.csv, CustomRegistration_NeuN_RM.csv, CustomRegistration_Thionine_RM.csv, and IntermediateCustomRegions_Load_byRegistrationType.csv files. 
+
+The output of the `ANOVA_Wilcoxon_Statistics.R` script was also published as Supplemental Data 3 (comparison between load values generated using QuickNII alone vs using QuickNII and VisuAlign) and Supplemental Data 4 (comparison between load values from 6m animals vs 14m animals).
 
 ## `ANOVA_Wilcoxon_Statistics.R`
 
@@ -59,7 +61,9 @@ Datasets output from the `CompileNutilOutput_IntermediateRegions.R` script are r
 
 ### Application in Manuscript: 
 
-ANOVA results are integrated to add the appropriate significance asterisk in Figure 4a. Wilcoxon results are included in the supplementary table 6 as a reference to indicate which regions are significantly impacted by the additional nonlinear warping performed in VisuAlign. 
+ANOVA results are integrated to add the appropriate significance asterisk in Figure 4a. Wilcoxon results are included in the supplementary table 6 as a reference to indicate which regions are significantly impacted by the additional nonlinear warping performed in VisuAlign. The output of the `ANOVA_Wilcoxon_Statistics.R`  script was also published as Supplemental Data 3 (comparison between load values generated using QuickNII alone vs using QuickNII and VisuAlign) and Supplemental Data 4 (comparison between load values from 6m animals vs 14m animals).
+
+
 
 
  
