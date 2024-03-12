@@ -27,7 +27,7 @@ Multi-level correlation output per stain with FDR-corrected p-values for all sta
 
 ### Application in Manuscript: 
 
-Multi-level correlation results produced from this script are represented in Figure 5a-c and used as input data for the GSEA (output represented in Figure 6). The compiled output of this script is published as Supplemental Data 5 and is the input for the GSEA completed in WebGestalt (see input parameters in the [WebGestalt_InputParameters.png] https://github.com/Neural-Systems-at-UIO/BRAINSPACE/tree/main/Scripts/Figure6_WebGestaltOutput_SampleMatch).
+Multi-level correlation results produced from this script are represented in Figure 5a-c and used as input data for the GSEA (output represented in Figure 6). The compiled output of this script is published as Supplemental Data 5 and is the input for the GSEA completed in WebGestalt (see input parameters in the [WebGestalt_InputParameters.png](https://github.com/Neural-Systems-at-UIO/BRAINSPACE/tree/main/Scripts/Figure6_WebGestaltOutput_SampleMatch)).
 
 ## `StainLoad_GeneExpression_ScatterPlots.R`
 
